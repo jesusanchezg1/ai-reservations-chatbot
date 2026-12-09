@@ -1,0 +1,10 @@
+[project]
+name = "ai-reservations-chatbot"
+version = "1.0.0"
+description = "AI chat assistant that answers questions and books tables for a restaurant (portfolio demo)."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

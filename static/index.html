@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Ámbar — AI reservations assistant (portfolio demo)</title>
+  <meta name="description" content="Portfolio demo: an AI chat assistant that answers questions and books tables for a fictitious restaurant.">
+  <link rel="stylesheet" href="/static/widget.css">
+  <style>
+    :root { --ink: #2b1a0f; --accent: #b45309; --muted: #6f5d4e; --paper: #fffaf3; --line: #eadfce; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.55; }
+    .demo-bar { background: #1f130b; color: #f5e6d3; font-size: 13px; text-align: center; padding: 8px 16px; }
+    .demo-bar strong { color: #fbbf24; }
+    header.hero { padding: 72px 24px 64px; text-align: center; background: radial-gradient(circle at 50% 0%, #fde7c7 0%, var(--paper) 70%); border-bottom: 1px solid var(--line); }
+    .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(36px, 6vw, 60px); margin: 0 0 8px; letter-spacing: -0.5px; }
+    .hero p.tag { font-size: 19px; color: var(--muted); margin: 0 0 28px; }
+    .cta { display: inline-block; background: var(--accent); color: #fff; border: 0; padding: 13px 22px; border-radius: 999px; font-size: 16px; cursor: pointer; }
+    .cta:hover { background: #8a3f06; }
+    main { max-width: 1040px; margin: 0 auto; padding: 48px 24px 120px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 28px; margin: 0 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-bottom: 56px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .dish { display: flex; justify-content: space-between; gap: 12px; }
+    .price { font-weight: 600; color: var(--accent); }
+    .hours td { padding: 3px 18px 3px 0; }
+    .about-demo { background: #fff; border: 1px dashed #d6b98f; border-radius: 14px; padding: 20px 22px; }
+    .about-demo ul { margin: 8px 0 0 18px; padding: 0; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <div class="demo-bar"><strong>Portfolio demo.</strong> Casa Ámbar is a fictitious restaurant: its address, phone number and menu are not real. Built by Jesús Sánchez González.</div>
+
+  <header class="hero">
+    <h1>Casa Ámbar</h1>
+    <p class="tag">Wood-fired Mexican cooking, mezcal and margaritas · Austin, TX</p>
+    <button class="cta" type="button" data-open-chat>Book a table with our AI host</button>
+  </header>
+
+  <main>
+    <h2>Favorites from the menu</h2>
+    <div class="grid">
+      <div class="card"><div class="dish"><h3>Tacos al pastor (3)</h3><span class="price">$15</span></div><p>Marinated pork, pineapple, onion, cilantro, corn tortillas.</p></div>
+      <div class="card"><div class="dish"><h3>Mole poblano</h3><span class="price">$22</span></div><p>Chicken in our 24-ingredient mole, sesame, rice.</p></div>
+      <div class="card"><div class="dish"><h3>Pescado zarandeado</h3><span class="price">$28</span></div><p>Wood-grilled red snapper with adobo, rice and salad.</p></div>
+      <div class="card"><div class="dish"><h3>Vegan pozole</h3><span class="price">$17</span></div><p>Hominy, red chile broth, mushrooms, radish, cabbage, tostadas.</p></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Hours</h2>
+        <table class="hours">
+          <tr><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tue – Thu</td><td>5:00 – 10:00 pm</td></tr>
+          <tr><td>Fri – Sat</td><td>5:00 – 11:00 pm</td></tr>
+          <tr><td>Sunday</td><td>11:00 am – 9:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h2>Ask our AI host</h2>
+        <p>Check availability and book a table for up to 10 guests, ask about allergens and vegan options, or send a catering request for a larger event. English or Spanish.</p>
+      </div>
+    </div>
+
+    <section class="about-demo">
+      <h2>About this demo</h2>
+      <p>The chat in the corner is a working AI assistant that runs Llama 3.1 locally with Ollama, so there are no per-message API fees. It streams its replies and uses tools to read the reservation book and write to it:</p>
+      <ul>
+        <li><strong>check_availability</strong>: real opening hours, 30-minute slots and seat limits.</li>
+        <li><strong>create_reservation</strong>: only after the guest confirms; returns a confirmation code.</li>
+        <li><strong>save_catering_request</strong>: groups of 11+ and private events go to the events team.</li>
+      </ul>
+      <p>Stack: Python, FastAPI, Server-Sent Events, SQLite, vanilla JavaScript. Source code and tests are in the project repository.</p>
+    </section>
+  </main>
+
+  <footer>Casa Ámbar is fictitious. Demo project by Jesús Sánchez González.</footer>
+
+  <script src="/static/widget.js" defer></script>
+</body>
+</html>

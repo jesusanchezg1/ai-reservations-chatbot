@@ -1,0 +1,61 @@
+{
+  "name": "Casa Ámbar — Mexican Kitchen",
+  "short_name": "Casa Ámbar",
+  "fictitious_notice": "Casa Ámbar is a fictitious restaurant created for a portfolio demo. Its address, phone number and menu are not real.",
+  "tagline": "Wood-fired Mexican cooking, mezcal and margaritas.",
+  "city": "Austin, TX",
+  "address": "450 Riverside Lane, Austin, TX (fictitious address)",
+  "phone": "(512) 555-0142",
+  "email": "hello@casa-ambar.example",
+  "timezone": "America/Chicago",
+  "hours": {
+    "monday": null,
+    "tuesday": ["17:00", "22:00"],
+    "wednesday": ["17:00", "22:00"],
+    "thursday": ["17:00", "22:00"],
+    "friday": ["17:00", "23:00"],
+    "saturday": ["17:00", "23:00"],
+    "sunday": ["11:00", "21:00"]
+  },
+  "reservations": {
+    "min_party": 1,
+    "max_party": 10,
+    "slot_minutes": 30,
+    "last_seating_minutes_before_close": 90,
+    "covers_per_slot": 40,
+    "booking_window_days": 60,
+    "hold_minutes": 15
+  },
+  "policies": [
+    "Reservations are for 1 to 10 guests. Groups of 11 or more, private events and catering go to our events team.",
+    "We hold a reserved table for 15 minutes after the reservation time.",
+    "To cancel or change a reservation, call (512) 555-0142.",
+    "Walk-ins are welcome; reservations are recommended on Friday and Saturday nights.",
+    "Happy hour is Tuesday to Friday from 5:00 pm to 7:00 pm: $8 margaritas and half-price guacamole.",
+    "Free parking in the lot behind the restaurant.",
+    "Dogs are welcome on the patio.",
+    "There is a kids menu for children under 12.",
+    "Our kitchen handles tree nuts, peanuts, sesame, gluten, dairy, eggs, fish and shellfish, so we cannot guarantee that any dish is free of allergens. Guests with severe allergies should tell their server."
+  ],
+  "menu": [
+    {"section": "Starters", "name": "Guacamole & chips", "price": 11, "description": "Avocado, serrano, lime, cilantro, house tortilla chips.", "tags": ["vegan", "gluten-free"], "allergens": []},
+    {"section": "Starters", "name": "Queso fundido", "price": 12, "description": "Melted Oaxaca and Chihuahua cheese with roasted poblano and chorizo (ask for it without chorizo).", "tags": ["vegetarian option"], "allergens": ["dairy"]},
+    {"section": "Starters", "name": "Elote", "price": 7, "description": "Grilled corn with chipotle mayo, cotija and chile.", "tags": ["vegetarian", "gluten-free"], "allergens": ["dairy", "egg"]},
+    {"section": "Tacos", "name": "Tacos al pastor (3)", "price": 15, "description": "Marinated pork, pineapple, onion, cilantro, corn tortillas.", "tags": ["gluten-free"], "allergens": []},
+    {"section": "Tacos", "name": "Mushroom tacos (3)", "price": 14, "description": "Wood-fired mushrooms, salsa macha, pickled onion, corn tortillas.", "tags": ["vegan", "gluten-free"], "allergens": ["sesame", "peanuts"]},
+    {"section": "Tacos", "name": "Baja fish tacos (3)", "price": 17, "description": "Beer-battered cod, cabbage, chipotle crema, flour tortillas.", "tags": [], "allergens": ["fish", "gluten", "dairy", "egg"]},
+    {"section": "Mains", "name": "Chicken enchiladas verdes", "price": 18, "description": "Salsa verde, crema, queso fresco, rice and beans.", "tags": ["gluten-free"], "allergens": ["dairy"]},
+    {"section": "Mains", "name": "Mole poblano", "price": 22, "description": "Chicken in our 24-ingredient mole, sesame, rice.", "tags": [], "allergens": ["tree nuts", "peanuts", "sesame", "gluten"]},
+    {"section": "Mains", "name": "Carne asada", "price": 29, "description": "Grilled skirt steak, charred onions, guacamole, tortillas.", "tags": ["gluten-free"], "allergens": []},
+    {"section": "Mains", "name": "Pescado zarandeado", "price": 28, "description": "Wood-grilled red snapper with adobo, rice and salad.", "tags": ["gluten-free"], "allergens": ["fish"]},
+    {"section": "Mains", "name": "Vegan pozole", "price": 17, "description": "Hominy, red chile broth, mushrooms, radish, cabbage, tostadas.", "tags": ["vegan", "gluten-free"], "allergens": []},
+    {"section": "Desserts", "name": "Churros", "price": 9, "description": "Cinnamon sugar churros with chocolate sauce.", "tags": ["vegetarian"], "allergens": ["gluten", "dairy", "egg"]},
+    {"section": "Desserts", "name": "Flan de cajeta", "price": 8, "description": "Goat-milk caramel flan.", "tags": ["vegetarian", "gluten-free"], "allergens": ["dairy", "egg"]},
+    {"section": "Drinks", "name": "Horchata", "price": 5, "description": "Rice and cinnamon drink, made in house.", "tags": ["vegan"], "allergens": ["tree nuts"]},
+    {"section": "Drinks", "name": "Agua fresca of the day", "price": 5, "description": "Ask your server for today's flavor.", "tags": ["vegan"], "allergens": []},
+    {"section": "Drinks", "name": "Classic margarita", "price": 13, "description": "Blanco tequila, lime, agave. 21+ only.", "tags": ["vegan"], "allergens": []},
+    {"section": "Drinks", "name": "Mezcal flight", "price": 18, "description": "Three 1 oz pours from Oaxaca. 21+ only.", "tags": ["vegan"], "allergens": []},
+    {"section": "Kids", "name": "Kids quesadilla", "price": 8, "description": "Flour tortilla, cheese, fruit cup. Under 12.", "tags": ["vegetarian"], "allergens": ["gluten", "dairy"]}
+  ],
+  "catering": "Catering and private events for 11 to 200 guests: taco bars, family-style dinners and a mezcal tasting. The events team replies within one business day with a quote."
+}
